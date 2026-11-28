@@ -2,12 +2,12 @@
  *
  *	@Project: @cldmv/lib-process
  *	@Filename: scripts/build.mjs
- *	@Date: 2026-11-28T00:00:00-08:00 (1796025600)
+ *	@Date: 2026-11-28T00:00:00-08:00 (1795852800)
  *	@Author: Nate Corcoran <CLDMV>
  *	@Email: <Shinrai@users.noreply.github.com>
  *	-----
  *	@Last modified by: Nate Corcoran <CLDMV> (Shinrai@users.noreply.github.com)
- *	@Last modified time: 2026-11-28T00:00:00-08:00 (1796025600)
+ *	@Last modified time: 2026-11-28T15:04:42-08:00 (1795907082)
  *	-----
  *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
  *
