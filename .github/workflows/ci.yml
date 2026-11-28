@@ -286,7 +286,7 @@ jobs:
             badges_branch: ${{ github.event.inputs.badges_branch || 'badges' }}
             badge_filename: ${{ github.event.inputs.badge_filename || 'coverage.json' }}
             upload_coverage_artifact: ${{ github.event.inputs.upload_coverage_artifact != 'false' }}
-            # build:ci (lint + format:check + types:build + the tsup build into dist/)
+            # build:ci (lint + format:check + types:build + the per-module esbuild build into dist/)
             # leaves src/ in place, so coverage still measures src/** after the build runs.
             coverage_build_command: "npm run build:ci"
 
