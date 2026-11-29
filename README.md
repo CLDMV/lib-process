@@ -8,13 +8,14 @@ Process safety for Node: liveness checks a crash can't leave stale, locks that r
 
 ## ✨ What's New
 
-### Latest: v0.1.1 (November 2026)
+### Latest: v0.1.2 (November 2026)
 
-- **A lock is free the moment `release()` returns** — `release()` and a holder's `close()` stop listening before they return, so a process that releases and then blocks (a `spawnSync` of the next process) no longer leaves that process timing out on an internal mutex ([#15](https://github.com/CLDMV/lib-process/pull/15)). The CommonJS entry is the generic CLDMV shim, with `require()` unchanged ([#12](https://github.com/CLDMV/lib-process/pull/12)).
-- [View full v0.1.1 Changelog](https://github.com/CLDMV/lib-process/blob/master/docs/changelog/v0/v0.1.1.md)
+- **`dist/` is built one file per module** — the single bundle is replaced by one minified file per source module, in the same layout as `src/`, so nothing is merged or duplicated. Exports and the `require()` / `import` shapes are unchanged, and no runtime code changed ([#18](https://github.com/CLDMV/lib-process/pull/18)).
+- [View full v0.1.2 Changelog](https://github.com/CLDMV/lib-process/blob/master/docs/changelog/v0/v0.1.2.md)
 
 ### Recent Releases
 
+- **v0.1.1** (November 2026) — a lock is free the moment `release()` returns, and the CommonJS entry is the generic CLDMV shim ([Changelog](https://github.com/CLDMV/lib-process/blob/master/docs/changelog/v0/v0.1.1.md))
 - **v0.1.0** (November 2026) — first release: `alive.hold()` / `alive.check()`, `lock()` and `safeKill()` ([Changelog](https://github.com/CLDMV/lib-process/blob/master/docs/changelog/v0/v0.1.0.md))
 
 ---
