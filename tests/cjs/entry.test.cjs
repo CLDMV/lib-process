@@ -46,6 +46,7 @@ test("src/index.cjs is the generic shim: require() returns the module object, sa
 	const esm = await import(pathToFileURL(path.join(root, "src", "index.mjs")).href);
 	const cjs = require(path.join(root, "src", "index.cjs"));
 	assert.equal(typeof cjs, "object");
+	assert.equal(cjs, require(path.join(root, "src", "index.mjs")));
 	assert.deepEqual(
 		Object.keys(cjs)
 			.filter((key) => key !== "__esModule")
