@@ -1,13 +1,13 @@
 /**
  *
  *	@Project: @cldmv/lib-process
- *	@Filename: /tests/probe-timeout.test.vitest.mjs
+ *	@Filename: tests/probe-timeout.test.vitest.mjs
  *	@Date: 2026-11-21T11:09:41-08:00 (1795288181)
  *	@Author: Nate Corcoran <CLDMV>
  *	@Email: <Shinrai@users.noreply.github.com>
  *	-----
  *	@Last modified by: Nate Corcoran <CLDMV> (Shinrai@users.noreply.github.com)
- *	@Last modified time: 2026-11-21T11:09:43-08:00 (1795288183)
+ *	@Last modified time: 2026-11-28T15:04:44-08:00 (1795907084)
  *	-----
  *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
  *
