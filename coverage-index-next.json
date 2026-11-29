@@ -1,6 +1,6 @@
 {
 	"version": 1,
-	"commit": "02260e5b23821a273925dca7f95ba1d65fc5b06a",
+	"commit": "d03e835579c9d9aca194ed940077fc8c7d976b15",
 	"files": {
 		"src/alive.mjs": {
 			"socketPathFor": [
