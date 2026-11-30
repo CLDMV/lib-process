@@ -1,13 +1,13 @@
 /**
  *
  *	@Project: @cldmv/lib-process
- *	@Filename: /tests/errors.test.vitest.mjs
+ *	@Filename: tests/errors.test.vitest.mjs
  *	@Date: 2026-11-21T10:45:19-08:00 (1795286719)
  *	@Author: Nate Corcoran <CLDMV>
  *	@Email: <Shinrai@users.noreply.github.com>
  *	-----
  *	@Last modified by: Nate Corcoran <CLDMV> (Shinrai@users.noreply.github.com)
- *	@Last modified time: 2026-11-21T11:06:10-08:00 (1795287970)
+ *	@Last modified time: 2026-11-28T15:04:43-08:00 (1795907083)
  *	-----
  *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
  *

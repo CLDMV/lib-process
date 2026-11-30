@@ -1,13 +1,13 @@
 /**
  *
  *	@Project: @cldmv/lib-process
- *	@Filename: /tests/cjs/entry.test.cjs
+ *	@Filename: tests/cjs/entry.test.cjs
  *	@Date: 2026-11-21T10:46:15-08:00 (1795286775)
  *	@Author: Nate Corcoran <CLDMV>
  *	@Email: <Shinrai@users.noreply.github.com>
  *	-----
  *	@Last modified by: Nate Corcoran <CLDMV> (Shinrai@users.noreply.github.com)
- *	@Last modified time: 2026-11-21T11:06:10-08:00 (1795287970)
+ *	@Last modified time: 2026-11-28T15:04:43-08:00 (1795907083)
  *	-----
  *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
  *
@@ -46,6 +46,7 @@ test("src/index.cjs is the generic shim: require() returns the module object, sa
 	const esm = await import(pathToFileURL(path.join(root, "src", "index.mjs")).href);
 	const cjs = require(path.join(root, "src", "index.cjs"));
 	assert.equal(typeof cjs, "object");
+	assert.equal(cjs, require(path.join(root, "src", "index.mjs")));
 	assert.deepEqual(
 		Object.keys(cjs)
 			.filter((key) => key !== "__esModule")
