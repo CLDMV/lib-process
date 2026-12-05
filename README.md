@@ -8,13 +8,14 @@ Process safety for Node: liveness checks a crash can't leave stale, locks that r
 
 ## ✨ What's New
 
-### Latest: v0.1.2 (November 2026)
+### Latest: v0.1.3 (December 2026)
 
-- **`dist/` is built one file per module** — the single bundle is replaced by one minified file per source module, in the same layout as `src/`, so nothing is merged or duplicated. Exports and the `require()` / `import` shapes are unchanged, and no runtime code changed ([#18](https://github.com/CLDMV/lib-process/pull/18)).
-- [View full v0.1.2 Changelog](https://github.com/CLDMV/lib-process/blob/master/docs/changelog/v0/v0.1.2.md)
+- **Development dependency bumps** — `@cldmv/configs` 1.6.0, `@cldmv/fix-headers` 2.6.3, `@cldmv/vitest-runner` 1.11.6 and vitest 5.1.2. No runtime code changed ([#25](https://github.com/CLDMV/lib-process/pull/25), [#27](https://github.com/CLDMV/lib-process/pull/27)).
+- [View full v0.1.3 Changelog](https://github.com/CLDMV/lib-process/blob/master/docs/changelog/v0/v0.1.3.md)
 
 ### Recent Releases
 
+- **v0.1.2** (November 2026) — `dist/` is built one file per module instead of a single bundle; no runtime change ([Changelog](https://github.com/CLDMV/lib-process/blob/master/docs/changelog/v0/v0.1.2.md))
 - **v0.1.1** (November 2026) — a lock is free the moment `release()` returns, and the CommonJS entry is the generic CLDMV shim ([Changelog](https://github.com/CLDMV/lib-process/blob/master/docs/changelog/v0/v0.1.1.md))
 - **v0.1.0** (November 2026) — first release: `alive.hold()` / `alive.check()`, `lock()` and `safeKill()` ([Changelog](https://github.com/CLDMV/lib-process/blob/master/docs/changelog/v0/v0.1.0.md))
 
