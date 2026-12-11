@@ -10,7 +10,7 @@ Process safety for Node: liveness checks a crash can't leave stale, locks that r
 
 ### Latest: v0.1.3 (December 2026)
 
-- **Development dependency bumps** — `@cldmv/configs` 1.7.0, `@cldmv/fix-headers` 2.6.4, `@cldmv/vitest-runner` 1.11.7 and vitest 5.1.2. No runtime code changed ([#25](https://github.com/CLDMV/lib-process/pull/25), [#27](https://github.com/CLDMV/lib-process/pull/27), [#31](https://github.com/CLDMV/lib-process/pull/31)).
+- **Development dependency bumps** — `@cldmv/configs` 1.7.0, `@cldmv/fix-headers` 2.6.4, `@cldmv/vitest-runner` 2.0.2 and vitest 5.1.2. No runtime code changed ([#25](https://github.com/CLDMV/lib-process/pull/25), [#27](https://github.com/CLDMV/lib-process/pull/27), [#31](https://github.com/CLDMV/lib-process/pull/31)).
 - [View full v0.1.3 Changelog](https://github.com/CLDMV/lib-process/blob/master/docs/changelog/v0/v0.1.3.md)
 
 ### Recent Releases
