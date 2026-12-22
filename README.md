@@ -8,17 +8,17 @@ Process safety for Node: liveness checks a crash can't leave stale, locks that r
 
 ## ✨ What's New
 
-### Latest: v0.1.4 (December 2026)
+### Latest: v0.1.5 (December 2026)
 
-- **Test runner bump, no runtime change** — `@cldmv/vitest-runner` moves to 2.2.2, which loads `flatted` from its own dependencies and passes a `--config` through to the coverage merge ([#37](https://github.com/CLDMV/lib-process/pull/37), [#39](https://github.com/CLDMV/lib-process/pull/39)). Dev dependency only; the published package is unchanged.
-- [View full v0.1.4 Changelog](https://github.com/CLDMV/lib-process/blob/master/docs/changelog/v0/v0.1.4.md)
+- **Dev tooling only** — `@cldmv/fix-headers` 2.9.0, `@cldmv/configs` 1.8.1 and `@cldmv/vitest-runner` 2.2.4 ([#41](https://github.com/CLDMV/lib-process/pull/41), [#43](https://github.com/CLDMV/lib-process/pull/43), [#44](https://github.com/CLDMV/lib-process/pull/44), [#45](https://github.com/CLDMV/lib-process/pull/45), [#47](https://github.com/CLDMV/lib-process/pull/47)). No runtime code changed.
+- [View full v0.1.5 Changelog](https://github.com/CLDMV/lib-process/blob/master/docs/changelog/v0/v0.1.5.md)
 
 ### Recent Releases
 
+- **v0.1.4** (December 2026) — `@cldmv/vitest-runner` 2.2.2 (dev dependency only); no runtime change ([Changelog](https://github.com/CLDMV/lib-process/blob/master/docs/changelog/v0/v0.1.4.md))
 - **v0.1.3** (December 2026) — development dependency bumps (`@cldmv/configs` 1.7.0, `@cldmv/fix-headers` 2.6.4, `@cldmv/vitest-runner` 2.1.0, vitest 5.1.2); no runtime change ([Changelog](https://github.com/CLDMV/lib-process/blob/master/docs/changelog/v0/v0.1.3.md))
 - **v0.1.2** (November 2026) — `dist/` is built one file per module instead of a single bundle; no runtime change ([Changelog](https://github.com/CLDMV/lib-process/blob/master/docs/changelog/v0/v0.1.2.md))
 - **v0.1.1** (November 2026) — a lock is free the moment `release()` returns, and the CommonJS entry is the generic CLDMV shim ([Changelog](https://github.com/CLDMV/lib-process/blob/master/docs/changelog/v0/v0.1.1.md))
-- **v0.1.0** (November 2026) — first release: `alive.hold()` / `alive.check()`, `lock()` and `safeKill()` ([Changelog](https://github.com/CLDMV/lib-process/blob/master/docs/changelog/v0/v0.1.0.md))
 
 ---
 
