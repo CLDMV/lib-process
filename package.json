@@ -1,6 +1,6 @@
 {
 	"name": "@cldmv/lib-process",
-	"version": "0.1.4",
+	"version": "0.1.5",
 	"description": "Process safety for Node: liveness checks a crash can't leave stale, locks that release when their holder dies, and kills that only ever reach your own processes.",
 	"type": "module",
 	"license": "Apache-2.0",
@@ -87,12 +87,12 @@
 	},
 	"homepage": "https://github.com/CLDMV/lib-process#readme",
 	"devDependencies": {
-		"@cldmv/configs": "^1.7.1",
+		"@cldmv/configs": "^1.8.1",
 		"@cldmv/eslint-plugin-jsonv": "^2.0.0",
-		"@cldmv/fix-headers": "^2.6.4",
+		"@cldmv/fix-headers": "^2.9.0",
 		"@cldmv/jsonv": "^1.2.4",
 		"@cldmv/prettier-plugin-jsonv": "^1.2.4",
-		"@cldmv/vitest-runner": "^2.2.2",
+		"@cldmv/vitest-runner": "^2.2.4",
 		"@eslint/css": "^2.0.1",
 		"@eslint/js": "^10.0.1",
 		"@eslint/json": "^2.1.1",
